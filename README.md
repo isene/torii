@@ -2,7 +2,7 @@
 
 <img src="img/torii.svg" align="left" width="150" height="150">
 
-![Rust](https://img.shields.io/badge/language-Rust-f74c00) ![License](https://img.shields.io/badge/license-Unlicense-green) ![Platform](https://img.shields.io/badge/platform-Linux-blue)
+![Rust](https://img.shields.io/badge/language-Rust-f74c00) ![License](https://img.shields.io/badge/license-Unlicense-green) ![Platform](https://img.shields.io/badge/platform-Linux-blue) [![Energy: A](https://img.shields.io/badge/energy-A-008700)](https://github.com/isene/grade#grades-measured)
 
 Captive-portal listener for NetworkManager. Replaces Firefox's removed
 "Open network login page" banner with a single small daemon that
