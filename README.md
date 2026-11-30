@@ -117,6 +117,12 @@ forever. Rust + zbus is the right tool here.
 | watchit | <https://github.com/isene/watchit> | Movies |
 | **torii** | <https://github.com/isene/torii> | Captive-portal listener |
 
+## Energy
+
+The energy badge at the top works like the label on a fridge.
+[grade](https://github.com/isene/grade#grades-measured) measured torii while nobody used the laptop. It used under 0.1 mW, which is class A.
+The classes run from A, under 1 mW, to G, over 300 mW.
+
 ## License
 
 Unlicense (public domain).
